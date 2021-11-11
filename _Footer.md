@@ -1,0 +1,1 @@
+![Dad jokes-horizontal-view](https://github.com/ENDPrasad/dad_jokes_using-_flutter/blob/main/Simulator%20Screen%20Shot%20-%20iPhone%2013%20mini%20-%202021-11-11%20at%2014.37.39.png)
